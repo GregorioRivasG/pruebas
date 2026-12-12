@@ -167,9 +167,6 @@ URL de producción: <https://illuminatte.freedev.app/>
 - **Validación de datos:** DTOs con Bean Validation en los microservicios.
 - **Variables sensibles:** `JWT_SECRET`, `DB_USERNAME` y `DB_PASSWORD` se gestionan mediante variables de entorno (`.env`), nunca en el código.
 - **HTTPS:** el despliegue en Freedev utiliza HTTPS.
-- **Roles:** **[especificar si hay roles adicionales, por ejemplo ADMIN]**.
-
-📎 Evidencias de seguridad: **[enlace a capturas en el documento de Drive]**
 
 ## Endpoints principales de la API
 
@@ -208,7 +205,7 @@ Archivo de workflow: [`.github/workflows/ci.yml`](./.github/workflows/ci.yml)
 - **Base de datos:** MySQL gestionada en el entorno de producción.
 - **Variables de entorno:** configuradas en el panel de Freedev (no expuestas en el repositorio).
 
-📎 [Evidencias de despliegue (Google Drive)](https://drive.google.com/drive/folders/1Pp72GewH04suQtb8OkfD-BY_xHWPLVLd?usp=sharing)
+[Evidencias de despliegue (Google Drive)](https://drive.google.com/drive/folders/1Pp72GewH04suQtb8OkfD-BY_xHWPLVLd?usp=sharing)
 
 ## Manual de usuario breve
 
