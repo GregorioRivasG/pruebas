@@ -12,7 +12,7 @@
 - Rosales García Matías Manuel
 - Walkup Nevárez Cristopher Fano
 
-🌐 **Aplicación desplegada:** <https://illuminatte.freedev.app/>
+**Aplicación desplegada:** <https://illuminatte.freedev.app/>
 
 ---
 
